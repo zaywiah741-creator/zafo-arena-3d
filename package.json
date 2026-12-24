@@ -1,0 +1,12 @@
+{
+  "name": "zafo-arena-3d",
+  "version": "1.0.0",
+  "description": "ZAFO ARENA 3D — Multiplayer PvP WebGL 3D Arena with climbing, lobby up/down, 5-button multi-touch, and WebSocket server.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
